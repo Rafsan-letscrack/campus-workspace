@@ -2,7 +2,7 @@
 
 **Course:** Software Development I (CSE-2340)
 **Institution:** International Islamic University Chittagong (IIUC)
-
+**Live URL:** https://campus-workspace-sigma.vercel.app
 Campus Workspace is a React Single Page Application (SPA) backed by Firebase Authentication and Cloud Firestore, allowing institutional users with .ac.bd email addresses (such as student@iiuc.ac.bd) to sign in, verify their email, and manage private personal notes.
 
 ## Features
